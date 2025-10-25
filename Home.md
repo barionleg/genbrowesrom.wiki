@@ -1,5 +1,7 @@
 [Welcome to the genbrowesrom wiki!](https://github.com/barionleg/genbrowesrom/wiki/Home/)
 
+Genome browser for phamerator.org
+
 sample .json code geners.json 
 
 https://barionleg.github.io/genbrowesrom/index.html
