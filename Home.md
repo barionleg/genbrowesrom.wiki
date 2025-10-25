@@ -2,6 +2,11 @@
 
 sample .json code geners.json 
 
+https://barionleg.github.io/genbrowesrom/index.html
+
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/fe21a33d-6e8e-4eb9-9d1f-53722159137c" />
+
+
 About Grand Parant Creators 🦆 & 🐝 or 🐮 & 🐶 symbols we respect because all of them are part of self big bÄNg & genesis first seconds of creation that layout or layer of SPACE or QKOCMㅎCИ ... Ångströmm symbol Å 
 
 experiment started OVER  ARCTICIRCLE  by  me & my Lives SatellitaS NÅTO ნატო ც.  (NOтA CAAVA), first mother of my children; so we try to start do online things; at that time I wrote everything I think or talk on facebook; oh, how many times became my account locked, because of angry bot; whole NORd supporting us, becouse we was remembaering self NORd. Pure SibARNiA (SVALBARd dRAWLAVS or enven S VÄL BÅRd, it about good campain at good tisch with dishies, Georgian Tradition, wich are very long in my gen in d'bÆRgen, wich are also my "nateslaves" like people call, sience Nota Clubes, people enjoy Bach's symphonic music och Mozzart was lyssened on "bis" and "bravo" in Conservatory, Phillharmonic or in .gov Operahous vog.Åრerah²o us or ours abreviature; Ourse Opera see 🥕 below  ) + other side of my roots
