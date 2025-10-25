@@ -20,7 +20,17 @@ So Q in hæPÅglifes or  hæ℞Åglifes are
 
 🏆 Börse de 🎡 PARIS  or Graal de PARIS 🎡🗼 ÅიიÅ Monument of აიია by Gogebawvili or like populister or maby rör ulister or rör юЛистЭР гОг иЛичтЕР, 
 
-⛡ began från гОr иЛуч тЕР on universal manner гØr иЛuч тЕР ... if I have even one or ✌ 24/7 assistentinna, she or multiples she should help me and 
+⛡ began från гОr иЛуч тЕР on universal manner гØr иЛuч тЕР ... 
+
+... on Physic Chemie or PC Pycckuü will I say ИЛИЧ От Club ÄÅ ხეhიЛuç; like Allt vettenskap här olika direckhoner, 🚇 or ⓂETRÅ or MŒTRÅ & MŒTEOЯR; same MŒTEÅЯR climat KBC have different [dimensionnions](https://en.wikipedia.org/wiki/Ionic_radius) there are Högbærg HÅgelwvinstituniv7777777777777777777777
+
+
+****************************************************************************************************************************************************************************o
+
+# 🌁   
+
+
+if I have even one or ✌ 24/7 assistentinna, she or multiples she should help me and 
 
 selfproduce textes I am lasy to describe, but maybe your children will bit kritisk to you in the future ...
 
