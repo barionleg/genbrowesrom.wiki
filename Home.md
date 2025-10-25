@@ -1,4 +1,4 @@
-Welcome to the genbrowesrom wiki!
+[Welcome to the genbrowesrom wiki!](https://github.com/barionleg/genbrowesrom/wiki/Home/)
 
 
 
