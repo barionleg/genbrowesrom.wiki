@@ -44,3 +44,4 @@ selfproduce textes I am lasy to describe, but maybe your children will bit kriti
 <img width="240" height="160" alt="image" src="https://github.com/user-attachments/assets/64471ed0-b98b-4f72-b946-4f8d64fad05f" />
 
 
+based on: https://gist.github.com/barionleg/0d987c16ec048c42f0e3e850654112b1
