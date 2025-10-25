@@ -47,3 +47,18 @@ selfproduce textes I am lasy to describe, but maybe your children will bit kriti
 
 
 based on: https://gist.github.com/barionleg/0d987c16ec048c42f0e3e850654112b1
+
+
+[Сказание_о_невидимом_граде_Китеже_и_деве_Февронии](https://ru.wikipedia.org/wiki/Сказание_о_невидимом_граде_Китеже_и_деве_Февронии)
+
+<img width="2655" height="1811" alt="image" src="https://github.com/user-attachments/assets/6e96f2b1-797e-44a2-8946-bff525a3e013" />
+
+https://sv.wikipedia.org/wiki/Vitsenap
+
+<img width="250" height="315" alt="image" src="https://github.com/user-attachments/assets/b6b9ac10-4d03-479c-ac15-b6c966422c23" />
+
+
+
+[медвежья опера](https://www.google.com/search?q=медвежья+опера&sca_esv=f95eb2d3c20a0c17&sxsrf=AE3TifM8D7SqmDAJGT5tkCgKT6fhGBxksg%3A1761376214810&ei=1nf8aIqgMf-ZkdUP_YjOyQg&ved=0ahUKEwiK4-Xc5b6QAxX_TKQEHX2EM4kQ4dUDCBA&uact=5&oq=медвежья+опера&gs_lp=Egxnd3Mtd2l6LXNlcnAiG9C80LXQtNCy0LXQttGM0Y8g0L7Qv9C10YDQsDIGEAAYFhgeMgYQABgWGB4yBRAAGO8FMgUQABjvBTIFEAAY7wUyBRAAGO8FSMf6A1CRqwJY-IcDcAl4AZABAJgBZKABxQiqAQQxNC4xuAEDyAEA-AEBmAIYoAKVDMICChAAGLADGNYEGEfCAgUQABiABMICBRAuGIAEwgIIEC4YgAQY1ALCAhQQLhiABBiXBRjcBBjeBBjfBNgBAcICCxAuGIAEGNQCGMsBwgIIEC4YgAQYywHCAggQABiABBjLAcICGhAuGIAEGNQCGMsBGJcFGNwEGN4EGN8E2AEBwgIXEC4YgAQYywEYlwUY3AQY3gQY3wTYAQHCAgkQABiABBgTGArCAgcQLhiABBgTwgIHEAAYgAQYE8ICFhAuGIAEGBMYlwUY3AQY3gQY4ATYAQGYAwCIBgGQBgi6BgYIARABGBSSBwQxOC42oAeJuQKyBwM5Lja4B4ELwgcKMi0xLjE3LjUuMcgHiQM&sclient=gws-wiz-serp)
+
+
